@@ -1,0 +1,12 @@
+{
+  "manifest_version": 3,
+  "name": "CBot",
+  "version": "1.0.0",
+  "description": "Chess.com canlı önerileri ve tamamlanmış maç analizi.",
+  "permissions": ["storage", "offscreen"],
+  "host_permissions": ["https://www.chess.com/*"],
+  "background": { "service_worker": "background.js", "type": "module" },
+  "action": { "default_popup": "popup.html", "default_title": "CBot" },
+  "content_scripts": [{ "matches": ["https://www.chess.com/*"], "js": ["content.js"], "run_at": "document_idle" }],
+  "content_security_policy": { "extension_pages": "script-src 'self' 'wasm-unsafe-eval'; object-src 'self'" }
+}

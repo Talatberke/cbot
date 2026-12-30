@@ -1,0 +1,12 @@
+<!doctype html><html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>CBot · PGN analizi</title></head>
+<body><main>
+  <header><div class="eyebrow">CBOT / YEREL ANALİZ</div><h1>Tamamlanmış maç analizi</h1><p>PGN metnini ekleyin. Analiz bu cihazda çalışır.</p></header>
+  <section><label for="pgn">PGN metni</label><textarea id="pgn" rows="9" placeholder='[Event "Maç"]'></textarea>
+  <div class="actions"><label>Derinlik <select id="depth"><option>8</option><option selected>12</option><option>16</option><option>20</option></select></label>
+  <button id="run">Analizi başlat</button><button id="cancel" disabled>İptal</button></div>
+  <p id="status" role="status">Hazır</p></section>
+  <section id="report" hidden><h2>Analiz özeti</h2><div id="summary"></div>
+  <div class="actions"><button id="json">JSON indir</button><button id="csv">CSV indir</button></div>
+  <h3>Hamleler</h3><div class="tablewrap"><table><thead><tr><th>Yarım hamle</th><th>Hamle</th><th>İlk tercih</th><th>Kayıp (cp)</th></tr></thead><tbody id="moves"></tbody></table></div>
+  <ul id="limits"></ul></section>
+</main><script type="module" src="/src/popup/analysis.ts"></script></body></html>

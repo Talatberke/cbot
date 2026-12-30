@@ -1,0 +1,17 @@
+node_modules/
+dist/
+releases/
+test-results/
+playwright-report/
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+build/
+.env
+.env.*
+!.env.example
+.DS_Store
+Thumbs.db
+*.log
+GITHUB_DEPLOY_AGENT.md

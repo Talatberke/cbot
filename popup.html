@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>CBot</title></head>
+<body>
+  <header><div class="logo" aria-hidden="true">CB</div><div><h1>CBot</h1><p>Satranç analiz aracı</p></div><span class="version">v1.0</span></header>
+  <main>
+    <section class="section live-section"><div class="row"><div><h2>Canlı analiz</h2><p>Bot ve insan maçlarında</p></div><label class="switch"><input id="enabled" type="checkbox" aria-label="Canlı analizi aç"><span></span></label></div>
+    <div id="status" role="status" class="status">Kapalı</div></section>
+    <section class="section"><h2>Öneri seviyesi</h2>
+      <label class="field" for="ratingLevel">Oyuncu puanı</label>
+      <select id="ratingLevel" class="wide-select">
+        <option value="beginner">Başlangıç · 400–1000</option>
+        <option value="intermediate">Orta · 1000–1600</option>
+        <option value="advanced">İleri · 1600–2000</option>
+        <option value="master">Usta · 2000–2400</option>
+        <option value="grandmaster">Büyükusta · 2400–2800</option>
+        <option value="elite">Elit · 2800+</option>
+      </select>
+      <p id="levelHint" class="hint">Analiz derinliği: 8</p>
+    </section>
+    <section class="section"><h2>Tahta ve görünüm</h2>
+      <label class="field">Ok görünümü<select id="arrowStyle"><option value="solid">Kalın</option><option value="thin">İnce</option></select></label>
+      <label class="field">Oynadığım renk<select id="playerColor"><option value="auto">Otomatik</option><option value="white">Beyaz</option><option value="black">Siyah</option></select></label>
+      <p class="hint">Otomatik renk veya tahta yönü okunamazsa seçtiğin renk yedek alınır. Tahtayı oyuncu rengine göre çevrilmiş tut.</p>
+      <label class="check"><input id="alternatives" type="checkbox"> Alternatif oklar</label>
+      <label class="check"><input id="console" type="checkbox"> İşlem bilgisi</label>
+    </section>
+    <section class="section"><h2>Maç analizi</h2><p>Tamamlanmış insan veya bot maçını inceleyin.</p><button id="openLastGame" disabled>Son tamamlanan maçı yükle</button><button id="openAnalysis">PGN dosyası / metni aç</button><p id="learningStatus" class="learning-status" role="status" aria-live="polite" hidden></p></section>
+    <p class="foot">Tamamlanan maçlardan model otomatik öğrenir. Tam motor analizi çalıştırılmaz.</p>
+  </main><script type="module" src="/src/popup/popup.ts"></script>
+</body></html>

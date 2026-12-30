@@ -1,0 +1,20 @@
+CBot third-party notices
+
+Stockfish.js 17.1.0, lite single-threaded WebAssembly
+Copyright and authors: see engine/AUTHORS.txt and upstream notices.
+License: GNU GPL version 3, included in engine/COPYING.txt.
+Corresponding upstream source for the npm release:
+https://github.com/nmrugg/stockfish.js/tree/602fd7e1a571a2be71f242942db90483731f2a1f
+Build instructions and source files are in that revision. The upstream
+README describes the Emscripten toolchain and build script.
+Stockfish upstream: https://github.com/official-stockfish/Stockfish
+The bundled engine files are unmodified files from stockfish@17.1.0.
+
+chess.js 1.4.0
+License: BSD-2-Clause, included in licenses/chess.js-LICENSE.txt.
+Source: https://github.com/jhlywa/chess.js/tree/v1.4.0
+
+When redistributing, retain these notices and license texts and provide
+the corresponding GPL source, including any modifications and build
+instructions for the exact binary distributed. If replacing the engine,
+update the source reference and license materials accordingly.
